@@ -11,9 +11,15 @@ products:{
  buffalo:{name:"Buffalo Ghee",perKg:1550,page:"buffalo-ghee.html",tone:"#f1d489",blurb:"Rich, creamy and full-bodied. Churned from cultured curd and clarified slowly.",
   images:{main:"buffalo-ghee.jpg","500g":"buffalo-ghee-500g.jpg","1kg":"buffalo-ghee-1kg.jpg","2kg":"buffalo-ghee-2kg.jpg"}}
 },
-promo:{enabled:true,popup:true,showOnce:"session", // "session" | "forever" | "always"
- code:"NEWYEAR5",pct:5,expires:"2027-01-31",stack:false,
- headline:"Celebrate the New Year with AGNIVEDA.FARMS",
- body:"Be among our first 100 customers and enjoy an exclusive 5% introductory offer. Use code NEWYEAR5 in your cart. Final eligibility is confirmed by our team on WhatsApp.",
- cta:"Shop Now",ctaLink:"shop.html",bg:"img04.jpg"}
+promo:{
+ enabled:true,            // false = hides BOTH the top banner and the popup
+ banner:true,bannerText:"Exclusive offers: message us on WhatsApp for your special discount.",
+ popup:true,showOnce:"session", // "session" (once per visit) | "forever" (once per device) | "always"
+ expires:"",              // optional last day, e.g. "2027-01-31". Leave "" for no expiry
+ eyebrow:"Exclusive Offers",
+ headline:"Exclusive Offers from AGNIVEDA.FARMS",
+ body:"Connect with us on WhatsApp to receive your special discount.",
+ cta:"Get Offer on WhatsApp",
+ waMessage:"Hello AGNIVEDA.FARMS Team,\n\nI would like to know about your current offers and coupon codes.\n\nPlease share the details.\n\nThank you.",
+ bg:"img04.jpg"}
 };
